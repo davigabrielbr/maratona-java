@@ -12,7 +12,6 @@ class FindAllTestJavaOrClass extends SimpleFileVisitor<Path> {
         if (matcher.matches(file)) {
             System.out.println(file.getFileName());
         }
-
         return FileVisitResult.CONTINUE;
     }
 }
